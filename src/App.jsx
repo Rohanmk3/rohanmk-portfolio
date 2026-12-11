@@ -57,56 +57,16 @@ const FEATURED_PROJECTS = [
 ]
 
 const CERTIFICATIONS = [
-  {
-    title: 'TCS iON Job Achiever — Graduate Engineer Trainee (GET-IT)',
-    issuer: 'TCS iON',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'TCS iON National Proficiency Test (NPT)',
-    issuer: 'TCS iON',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'Advanced Network Attacks, Web Hacking, and Cryptography',
-    issuer: 'Coursera',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'Classical Cryptosystems and Core Concepts',
-    issuer: 'Coursera',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'Ethical Hacking',
-    issuer: 'Infosys Springboard',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'Microsoft Azure DevOps Solutions',
-    issuer: 'Infosys Springboard',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'Exploratory Data Analysis for Machine Learning',
-    issuer: 'Coursera',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'Social Network Analysis',
-    issuer: 'Coursera',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'Introduction to Python',
-    issuer: 'Infosys Springboard',
-    href: CERT_REPO_URL,
-  },
-  {
-    title: 'Research Methodologies',
-    issuer: 'Coursera',
-    href: CERT_REPO_URL,
-  },
+  { title: 'TCS iON Job Achiever — Graduate Engineer Trainee (GET-IT)', issuer: 'TCS iON', href: CERT_REPO_URL },
+  { title: 'TCS iON National Proficiency Test (NPT)', issuer: 'TCS iON', href: CERT_REPO_URL },
+  { title: 'Advanced Network Attacks, Web Hacking, and Cryptography', issuer: 'Coursera', href: CERT_REPO_URL },
+  { title: 'Classical Cryptosystems and Core Concepts', issuer: 'Coursera', href: CERT_REPO_URL },
+  { title: 'Ethical Hacking', issuer: 'Infosys Springboard', href: CERT_REPO_URL },
+  { title: 'Microsoft Azure DevOps Solutions', issuer: 'Infosys Springboard', href: CERT_REPO_URL },
+  { title: 'Exploratory Data Analysis for Machine Learning', issuer: 'Coursera', href: CERT_REPO_URL },
+  { title: 'Social Network Analysis', issuer: 'Coursera', href: CERT_REPO_URL },
+  { title: 'Introduction to Python', issuer: 'Infosys Springboard', href: CERT_REPO_URL },
+  { title: 'Research Methodologies', issuer: 'Coursera', href: CERT_REPO_URL },
 ]
 
 const PROCESS = [
@@ -123,7 +83,7 @@ function Preloader({ onDone }) {
     <motion.div className="fixed inset-0 z-50 grid place-items-center bg-black" exit={{ y: '-100%' }} transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}>
       <div className="overflow-hidden">
         <motion.h1 className="font-display text-5xl font-bold md:text-7xl" initial={{ y: '110%' }} animate={{ y: 0 }} transition={{ duration: 0.8, ease: 'easeOut' }}>
-          Leeshark<span className="text-shark">.</span>
+          Rohanmk<span className="text-shark">.</span>
         </motion.h1>
       </div>
     </motion.div>
@@ -134,7 +94,7 @@ function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-black/80 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4" aria-label="Main">
-        <a href="#top" className="font-display text-xl font-bold">Leeshark<span className="text-shark">.</span></a>
+        <a href="#top" className="font-display text-xl font-bold">Rohanmk<span className="text-shark">.</span></a>
         <ul className="flex flex-wrap gap-4 text-sm md:gap-8">
           {NAV.map((n) => (
             <li key={n}><a className="text-white/70 transition hover:text-shark" href={`#${n.toLowerCase()}`}>{n}</a></li>
@@ -322,7 +282,7 @@ function Footer() {
           <li><a className="hover:text-shark" href={LINKS.github} target="_blank" rel="noreferrer">GitHub</a></li>
           <li><a className="hover:text-shark" href={LINKS.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
         </ul>
-        <p className="mt-16 text-sm text-white/40">&copy; {new Date().getFullYear()} Leeshark. Rohan M K</p>
+        <p className="mt-16 text-sm text-white/40">&copy; {new Date().getFullYear()} Rohanmk. Rohan M K</p>
       </div>
     </footer>
   )
