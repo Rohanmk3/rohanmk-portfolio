@@ -19,7 +19,7 @@ const FEATURED_PROJECTS = [
     name: 'CyberShield',
     text: 'Real-time network intrusion detection and prevention for small networks, built with Python, Scapy, Isolation Forest, iptables and Streamlit. Published in JETIR.',
     tags: ['Python', 'Scapy', 'Streamlit'],
-    href: 'http://www.jetir.org/view?paper=JETIR2605348',
+    href: 'https://www.jetir.org/view?paper=JETIR2605348',
     cta: 'Read the paper',
   },
   {
