@@ -83,7 +83,7 @@ function Preloader({ onDone }) {
     <motion.div className="fixed inset-0 z-50 grid place-items-center bg-black" exit={{ y: '-100%' }} transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}>
       <div className="overflow-hidden">
         <motion.h1 className="font-display text-5xl font-bold md:text-7xl" initial={{ y: '110%' }} animate={{ y: 0 }} transition={{ duration: 0.8, ease: 'easeOut' }}>
-          ROHAN M K<span className="text-shark">.</span>
+          ROHAN M K
         </motion.h1>
       </div>
     </motion.div>
@@ -94,7 +94,7 @@ function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-black/80 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4" aria-label="Main">
-        <a href="#top" className="font-display text-xl font-bold">ROHAN M K<span className="text-shark">.</span></a>
+        <a href="#top" className="font-display text-xl font-bold">ROHAN M K</a>
         <ul className="flex flex-wrap gap-4 text-sm md:gap-8">
           {NAV.map((n) => (
             <li key={n}><a className="text-white/70 transition hover:text-shark" href={`#${n.toLowerCase()}`}>{n}</a></li>
