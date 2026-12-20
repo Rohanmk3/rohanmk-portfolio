@@ -6,14 +6,37 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  @apply bg-black text-white font-body antialiased;
+  @apply bg-[#0b1020] text-slate-100 font-body antialiased;
 }
 :focus-visible {
-  outline: 2px solid #FF2A2A;
+  outline: 2px solid #22d3ee;
   outline-offset: 3px;
 }
+
+/* Colourful helpers */
+.gradient-text {
+  background: linear-gradient(90deg, #a78bfa, #f472b6, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.glass {
+  @apply rounded-3xl border border-white/10 bg-white/[0.04] backdrop-blur;
+}
+.blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  opacity: 0.45;
+  animation: float 14s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40px, -30px) scale(1.08); }
+  66% { transform: translate(-30px, 20px) scale(0.95); }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+  html { scroll-behavior: auto; }
+  .blob { animation: none; }
 }
