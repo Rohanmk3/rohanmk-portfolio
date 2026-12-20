@@ -212,10 +212,10 @@ function Hero() {
         </motion.span>
         <motion.h1 {...fadeUp} className="font-display text-5xl font-bold leading-[1.05] md:text-7xl">
           Hi, I'm <span className="gradient-text">Rohan M K</span>.
-          <br />I build secure, reliable software.
+          <span className="mt-3 block text-3xl font-semibold leading-tight text-slate-200 md:text-5xl">A recent Computer Science Engineering graduate, looking to launch my career as a software engineer.</span>
         </motion.h1>
         <motion.p {...fadeUp} className="mt-6 max-w-2xl text-lg text-slate-300">
-          Python Developer · AI &amp; Process Automation · Security. Computer Science graduate (2026) from Mysuru, Karnataka.
+          I enjoy turning ideas into working projects with Python, from an IT helpdesk agent on IBM watsonx Orchestrate to a published network security system. Ready to learn fast, contribute from day one, and join immediately in Bengaluru or Mysuru.
         </motion.p>
         <p className="mt-6 h-9 font-display text-2xl text-cyan-300 md:text-3xl" aria-live="off">
           {typed}<span className="ml-0.5 inline-block w-[2px] animate-pulse bg-cyan-300">&nbsp;</span>
@@ -247,7 +247,7 @@ function About() {
         <motion.div {...fadeUp} className="glass p-7">
           <p className="text-2xl">🎓</p>
           <p className="mt-3 text-lg leading-relaxed text-slate-300">
-            I am a Computer Science and Engineering graduate (2023 to 2026) from PES College of Engineering, Mandya, with a diploma from Govt. CPC Polytechnic, Mysuru. I am looking for my first role as a software developer (Python or Java) in Bengaluru or Mysuru.
+            I am a Computer Science and Engineering graduate (2023 to 2026) from PES College of Engineering, Mandya, with a diploma from Govt. CPC Polytechnic, Mysuru. I am looking for a software or IT role in Bengaluru or Mysuru.
           </p>
         </motion.div>
         <motion.div {...fadeUp} className="glass p-7">
@@ -408,7 +408,7 @@ function Contact() {
       <div className="blob -right-20 top-10 h-80 w-80 bg-fuchsia-600" aria-hidden="true" />
       <div className="relative mx-auto max-w-6xl px-6 py-24">
         <SectionTitle kicker="Say hello" title="Let's work together." />
-        <p className="mt-4 max-w-xl text-slate-300">Hiring for a Python, Java or automation role in Bengaluru or Mysuru? I'd love to hear from you.</p>
+        <p className="mt-4 max-w-xl text-slate-300">Hiring for a software or IT role in Bengaluru or Mysuru? I'd love to hear from you.</p>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {CONTACTS.map((c) => (
             <motion.a key={c.label} href={c.href} target={c.href.startsWith('http') ? '_blank' : undefined} rel="noreferrer" whileHover={{ y: -6 }}
