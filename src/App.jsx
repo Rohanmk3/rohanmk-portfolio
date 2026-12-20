@@ -215,7 +215,7 @@ function Hero() {
           <span className="mt-3 block text-3xl font-semibold leading-tight text-slate-200 md:text-5xl">A recent Computer Science Engineering graduate, looking to launch my career as a software engineer.</span>
         </motion.h1>
         <motion.p {...fadeUp} className="mt-6 max-w-2xl text-lg text-slate-300">
-          I enjoy turning ideas into working projects. Ready to learn fast and contribute from day one. Immediate joiner.
+          I enjoy turning new ideas into working projects. A quick learner, ready to contribute from day one and available to join immediately.
         </motion.p>
         <p className="mt-6 h-9 font-display text-2xl text-cyan-300 md:text-3xl" aria-live="off">
           {typed}<span className="ml-0.5 inline-block w-[2px] animate-pulse bg-cyan-300">&nbsp;</span>
